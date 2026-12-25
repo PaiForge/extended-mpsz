@@ -14,7 +14,8 @@
 
 | ファイル | 内容 |
 |---|---|
-| [SPEC.md](SPEC.md) | 仕様本文。バージョン 2.0、状態は草案（Draft） |
+| [SPEC.md](SPEC.md) | 仕様本文。バージョン 2.0.1、状態は草案（Draft） |
+| [conformance/](conformance/) | 受理・拒否・正規形を検証する適合性テストデータ（JSON） |
 | [CHANGELOG.md](CHANGELOG.md) | 仕様の変更履歴 |
 | [LICENSE](LICENSE) | CC BY 4.0 の全文 |
 
@@ -28,7 +29,7 @@
 
 | riichi-mahjong | 対応する仕様 |
 |---|---|
-| 1.0.0 以降 | 2.0（Draft） |
+| 1.0.0 以降 | 2.0.0（Draft） |
 | 0.11.x 以前 | 1.x |
 
 実装状況の詳細は riichi-mahjong 側の文書（README の「対応仕様」、CHANGELOG）を参照してください。
