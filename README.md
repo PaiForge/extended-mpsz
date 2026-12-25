@@ -15,6 +15,7 @@
 | ファイル | 内容 |
 |---|---|
 | [SPEC.md](SPEC.md) | 仕様本文。バージョン 2.0.1、状態は草案（Draft） |
+| [conformance/](conformance/) | 受理・拒否・正規形を検証する適合性テストデータ（JSON） |
 | [CHANGELOG.md](CHANGELOG.md) | 仕様の変更履歴 |
 | [LICENSE](LICENSE) | CC BY 4.0 の全文 |
 
